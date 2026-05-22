@@ -1,0 +1,16 @@
+{
+  "name": "ai-workspace",
+  "private": true,
+
+  "packageManager": "pnpm@10.0.0",
+
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build"
+  },
+
+  "devDependencies": {
+    "turbo": "^2.9.12",
+    "typescript": "^5.0.0"
+  }
+}

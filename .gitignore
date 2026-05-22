@@ -1,0 +1,45 @@
+# dependencies
+node_modules
+
+# turbo
+.turbo
+
+# next
+.next
+out
+
+# build
+dist
+build
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode
+
+# docker
+postgres_data
+
+# typescript
+*.tsbuildinfo
+
+# coverage
+coverage
+
+# uploads
+uploads
+
+# misc
+.tmp
+.cache
